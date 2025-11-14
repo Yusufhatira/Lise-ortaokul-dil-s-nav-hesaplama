@@ -1,0 +1,1 @@
+# Lise-ortaokul-dil-s-nav-hesaplama
